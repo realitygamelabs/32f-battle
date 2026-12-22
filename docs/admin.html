@@ -1,0 +1,26 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex"><title>32F · Owner stats</title><link rel="stylesheet" href="style.css">
+<body>
+<header><div><b class="logo">32F</b><span>OWNER STATS</span></div><button id="out" hidden>Sign out</button></header>
+<main>
+<form id="login"><h1>STATS</h1><input id="key" type="password" placeholder="Owner key" aria-label="Owner key" required autocomplete="current-password"> <button>Unlock</button></form>
+<p id="message" role="status"></p>
+<section id="report" hidden>
+<div id="toggle"><button data-mode="survivor">Survivor Mode</button><button data-mode="canon">Full Canon Mode</button></div>
+<p id="summary"></p><button id="refresh">Refresh</button>
+<h2>CAST PERFORMANCE</h2>
+<p>Each cast vs. everyone outside that season. The last column shows percentage points above or below 50%.</p>
+<div id="casts"></div>
+<h2 id="detail">PLAYER BREAKDOWN</h2>
+<select id="person" aria-label="Player"></select>
+<p id="record"></p>
+<div id="groups"></div>
+<p>Returning players count in each season they played. Skips never affect win rates.</p>
+<details><summary id="expand">All opponents</summary><div id="opponents"></div></details>
+<h2>WIN RATE LEADERBOARD</h2>
+<label>Minimum decisions <input id="minimum" type="number" min="0" value="0"></label>
+<p>Select a player to see their matchups. Ties sort by wins, then name.</p>
+<div id="leaders"></div>
+</section>
+</main>
+<script src="config.js"></script><script src="roster.js"></script><script src="common.js"></script><script src="stats.js"></script>
+</body></html>
