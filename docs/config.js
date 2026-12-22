@@ -1,1 +1,1 @@
-const API = 'https://arena32f.realitygamelabs.workers.dev/';
+const API = 'https://arena32f.realitygamelabs.workers.dev';
